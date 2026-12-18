@@ -1,0 +1,17 @@
+# Default-deny private source code, configs, databases, models & media
+*.py
+!public_modules/*.py
+*.pyc
+__pycache__/
+*.json
+!cau_hinh_ai.example.json
+*.db
+*.onnx
+*.mp4
+*.wav
+*.mp3
+*.log
+*.vbs
+*.lnk
+.DS_Store
+Thumbs.db

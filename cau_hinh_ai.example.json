@@ -1,0 +1,23 @@
+{
+  "che_do": "AUTO",
+  "provider": "gemini",
+  "api_key": "YOUR_GEMINI_API_KEY_HERE",
+  "model": "gemini-3.5-flash-lite",
+  "base_url": "",
+  "huong_doc": "MANGA",
+  "kieu_chu": "MALI",
+  "ngon_ngu_nguon": "auto",
+  "ngon_ngu_ui": "vi",
+  "giong_noi": {
+    "asr": "local",
+    "ngon_ngu": "auto",
+    "ngu_canh": "video",
+    "giong": "auto",
+    "toc_do": 1.15,
+    "giam_am_goc": 0.7,
+    "song_ngu": false,
+    "cuon_chieu": true,
+    "uu_tien_phu_de_man_hinh": true,
+    "cam_bien_mat_moi": true
+  }
+}
